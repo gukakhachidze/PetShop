@@ -1,0 +1,150 @@
+{
+  "pets": [
+    {
+      "id": 1,
+      "name": "Rex",
+      "type": "Dog",
+      "breed": "Corgi",
+      "price": 750,
+      "description": "Rex is a playful Corgi who loves to run and play fetch. He is great with children and other pets.",
+      "image": "🐕",
+      "isPopular": true,
+      "stock": 3,
+      "categoryId": 1
+    },
+    {
+      "id": 2,
+      "name": "Mittens",
+      "type": "Cat",
+      "breed": "British Shorthair",
+      "price": 500,
+      "description": "Mittens is a gentle and affectionate British Shorthair. She loves to cuddle and play with toys.",
+      "image": "🐱",
+      "isPopular": true,
+      "stock": 2,
+      "categoryId": 2
+    },
+    {
+      "id": 3,
+      "name": "Polly",
+      "type": "Bird",
+      "breed": "Parrot",
+      "price": 300,
+      "description": "Polly is a colorful and talkative parrot. She can already say a few words and loves to whistle.",
+      "image": "🦜",
+      "isPopular": true,
+      "stock": 0,
+      "categoryId": 3
+    },
+    {
+      "id": 4,
+      "name": "Buddy",
+      "type": "Dog",
+      "breed": "Golden Retriever",
+      "price": 850,
+      "description": "Buddy is a friendly and loyal Golden Retriever. He is highly trainable and loves swimming.",
+      "image": "🐶",
+      "isPopular": false,
+      "stock": 5,
+      "categoryId": 1
+    },
+    {
+      "id": 5,
+      "name": "Kiwi",
+      "type": "Bird",
+      "breed": "Canary",
+      "price": 450,
+      "description": "Kiwi is a beautiful singing canary. His melodious songs bring joy to any home.",
+      "image": "🐦",
+      "isPopular": false,
+      "stock": 0,
+      "categoryId": 3
+    },
+    {
+      "id": 6,
+      "name": "Luna",
+      "type": "Cat",
+      "breed": "Siamese",
+      "price": 700,
+      "description": "Luna is an elegant Siamese cat with striking blue eyes. She is very vocal and loves attention.",
+      "image": "😺",
+      "isPopular": true,
+      "stock": 4,
+      "categoryId": 2
+    },
+    {
+      "id": 7,
+      "name": "Charlie",
+      "type": "Bird",
+      "breed": "Macaw",
+      "price": 1200,
+      "description": "Charlie is a stunning Macaw with vibrant colors. He can speak many phrases and is very sociable.",
+      "image": "🦚",
+      "isPopular": true,
+      "stock": 2,
+      "categoryId": 3
+    },
+    {
+      "id": 8,
+      "name": "Max",
+      "type": "Dog",
+      "breed": "German Shepherd",
+      "price": 950,
+      "description": "Max is a brave and intelligent German Shepherd. He is loyal, protective and easy to train.",
+      "image": "🐕‍🦺",
+      "isPopular": false,
+      "stock": 6,
+      "categoryId": 1
+    },
+    {
+      "name": "max",
+      "type": "Dog",
+      "breed": "",
+      "price": 55,
+      "description": "asdasd",
+      "image": "🐕",
+      "isPopular": false,
+      "stock": 1,
+      "categoryId": 1,
+      "id": 9
+    }
+  ],
+  "categories": [
+    {
+      "id": 1,
+      "name": "Dogs",
+      "icon": "🐕",
+      "description": "Loyal and loving canine companions"
+    },
+    {
+      "id": 2,
+      "name": "Cats",
+      "icon": "🐱",
+      "description": "Independent and affectionate feline friends"
+    },
+    {
+      "id": 3,
+      "name": "Birds",
+      "icon": "🦜",
+      "description": "Colorful and intelligent avian companions"
+    },
+    {
+      "id": 4,
+      "name": "Fish",
+      "icon": "🐠",
+      "description": "Peaceful and beautiful aquatic pets"
+    },
+    {
+      "id": 5,
+      "name": "Small Pets",
+      "icon": "🐹",
+      "description": "Small furry friends perfect for any home"
+    },
+    {
+      "name": "Dogs",
+      "icon": "🐶",
+      "description": "",
+      "id": 6
+    }
+  ]
+}
